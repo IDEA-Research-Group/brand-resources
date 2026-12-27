@@ -68,7 +68,11 @@ Headings use [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk) an
 
 ## Terms of use
 
-The IDEA logo identifies the group. Members can use these files in their work for the group, and others can use the logo to refer to it. Please do not use it in a way that suggests the group endorses something without asking us first.
+**The IDEA Research Group name, logo and visual identity are the property of the IDEA Research Group (University of Seville, PAIDI TIC-258). All rights reserved.** Publishing these files here does not transfer any rights or grant an open licence over them.
+
+- **Group members** can use these files in their work for the group.
+- **Others** can use the logo, unmodified, only to refer to the group.
+- **Any other use** needs the group's prior permission. This includes changing the logo, using it commercially, or suggesting that the group endorses or takes part in something.
 
 The templates also contain the logos of the University of Seville and the I3US institute. Those belong to their owners and follow their own rules.
 
